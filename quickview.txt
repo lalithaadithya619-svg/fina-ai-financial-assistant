@@ -1,0 +1,60 @@
+--------------------------------------------------------------------------------------------------------------------------
+---💰 Fina — AI Financial Assistant (v1)---
+
+Fina is an AI-powered personal finance assistant designed for the Indian financial ecosystem (₹, SIP, PPF, ELSS, Nifty, etc.).
+
+It combines financial planning, visualization, and AI-driven insights into a single interactive workflow.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+---🚀 Features ---
+
+
+📊 Live Market Snapshot
+View basic market data using Yahoo Finance integration.
+
+
+💵 Financial Onboarding
+     Input income & expenses
+     Select investor level (Beginner → Advanced)
+     Analyze savings and investment capacity
+
+
+🎯 1 Crore Goal Projection
+     Long-term estimation toward ₹1,00,00,000
+     Based on risk level and monthly investment
+
+
+📈 Data Visualization
+     Investment growth chart
+     SIP allocation pie chart
+     Per-instrument breakdown
+
+
+🧠 AI Insights (Groq)
+      Quick, contextual financial advice
+      Based on user inputs
+
+
+💬 AI Chat Assistant
+     Advisor-style interaction
+     Uses latest calculated financial data for context
+
+
+💾 Local Data Storage
+     Uses SQLite (finance.db)
+     Stores user entries locally for analysis
+     Enables more personalized future insights
+
+
+ -------------------------------------------------------------------------------------------------------------------------
+
+🛠 Tech Stack
+    - Python
+    - Streamlit (Frontend)
+    - FastAPI (Backend / APIs) (if used)
+    - SQLite (Database)
+    - Groq API (AI Integration)
+    - Matplotlib / Pandas (Visualization)
+
+--------------------------------------------------------------------------------------------------------------------------
